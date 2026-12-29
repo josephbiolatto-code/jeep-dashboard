@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1118">
+<title>Jeep Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1118;--panel:#151f29;--panel2:#1c2935;--muted:#91a0ad;--white:#f5f8fa;--green:#68d69a;--blue:#77c7f2;--line:#293744}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 16px calc(28px + env(safe-area-inset-bottom))}
+main{max-width:620px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:22px 2px 20px}.eyebrow{font-size:10px;letter-spacing:2.5px;color:var(--muted);font-weight:800}.brand{font-size:25px;font-weight:850;letter-spacing:1px;margin-top:5px}.model{font-size:10px;letter-spacing:1.4px;color:var(--muted);margin-top:5px}.pill{font-size:10px;color:#ffca76;background:#4b351b;padding:7px 10px;border-radius:20px;font-weight:800}
+.hero{background:linear-gradient(145deg,#203440,#14212b 72%);border:1px solid #2c414e;border-radius:24px;padding:20px;margin-bottom:20px}.herohead,.split{display:flex;justify-content:space-between;align-items:center}.section{font-size:11px;letter-spacing:1.4px;font-weight:800;color:#c0ccd4}.bolt{font-size:23px;color:var(--green)}.percent{font-size:62px;font-weight:750;letter-spacing:-3px;margin:12px 0 8px}.percent small{font-size:23px;color:#c0ccd4;letter-spacing:0}.track{height:9px;border-radius:20px;background:#3a4b55;overflow:hidden}.fill{height:100%;width:78%;background:var(--green);border-radius:20px}.split{margin-top:15px}.big{font-size:18px;font-weight:700}.small{font-size:10px;color:var(--muted);letter-spacing:.7px;margin-bottom:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:15px;min-height:120px}.ico{font-size:21px;color:var(--blue)}.label{font-size:11px;color:var(--muted);margin-top:13px}.value{font-size:17px;font-weight:700;margin-top:5px}.heading{font-size:11px;letter-spacing:1.5px;color:var(--muted);font-weight:800;margin:23px 2px 12px}.notice{margin-top:17px;padding:13px;border-radius:14px;background:#2c261b;color:#f3d6a5;font-size:12px;line-height:1.5}.tabs{display:flex;gap:8px;margin:20px 0}.tab{flex:1;background:var(--panel);border:1px solid var(--line);color:#c3ced6;padding:11px 6px;border-radius:12px;font-size:12px;font-weight:700}.tab.active{background:#203d4d;border-color:#37647b;color:#fff}.page{display:none}.page.active{display:block}.rowline{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:13px}.rowline span:first-child{color:var(--muted)}.foot{font-size:10px;color:#71818d;text-align:center;margin:24px 0 8px}
+</style>
+</head>
+<body><main>
+<header class="top"><div><div class="eyebrow">TON VÉHICULE, EN UN COUP D’ŒIL</div><div class="brand">JEEP DASHBOARD</div><div class="model">COMPASS • 100 % ÉLECTRIQUE</div></div><div class="pill">MODE DÉMO</div></header>
+<nav class="tabs"><button class="tab active" data-page="overview">Aperçu</button><button class="tab" data-page="charge">Recharge</button><button class="tab" data-page="vehicle">Véhicule</button></nav>
+<section id="overview" class="page active">
+<div class="hero"><div class="herohead"><div class="section">BATTERIE HAUTE TENSION</div><div class="bolt">ϟ</div></div><div class="percent">78<small> %</small></div><div class="track"><div class="fill"></div></div><div class="split"><div><div class="small">AUTONOMIE ESTIMÉE</div><div class="big">312 km</div></div><div style="text-align:right"><div class="small">ÉTAT DE CHARGE</div><div class="big">À l’arrêt</div></div></div></div>
+<div class="heading">ÉTAT DU VÉHICULE</div><div class="grid">
+<div class="card"><div class="ico">♨</div><div class="label">Température batterie</div><div class="value">À récupérer</div></div>
+<div class="card"><div class="ico">⌖</div><div class="label">Localisation</div><div class="value">Non connectée</div></div>
+<div class="card"><div class="ico">❄</div><div class="label">Température extérieure</div><div class="value">À récupérer</div></div>
+<div class="card"><div class="ico">◉</div><div class="label">Kilométrage</div><div class="value">À récupérer</div></div></div>
+<div class="notice"><b>Prototype — données fictives.</b> Cette version ne se connecte pas encore à Jeep/Stellantis. Les valeurs affichées ne décrivent pas l’état réel de ton véhicule.</div>
+</section>
+<section id="charge" class="page"><div class="heading">SUIVI DE RECHARGE</div><div class="card"><div class="ico">ϟ</div><div class="label">État de recharge</div><div class="value">Aucune session reçue</div><div class="rowline"><span>Puissance instantanée</span><b>— kW</b></div><div class="rowline"><span>Temps restant</span><b>—</b></div><div class="rowline"><span>Dernière recharge</span><b>Non disponible</b></div></div><div class="notice">L’historique sera activé lorsque nous aurons validé l’accès aux données de recharge du Compass électrique.</div></section>
+<section id="vehicle" class="page"><div class="heading">INFORMATIONS VÉHICULE</div><div class="card"><div class="rowline"><span>Modèle</span><b>Jeep Compass électrique</b></div><div class="rowline"><span>Verrouillage</span><b>—</b></div><div class="rowline"><span>Portes / coffre</span><b>—</b></div><div class="rowline"><span>État de santé batterie</span><b>—</b></div><div class="rowline"><span>Position GPS</span><b>—</b></div></div><div class="notice">Les champs seront renseignés uniquement si les services connectés Jeep les rendent accessibles.</div></section>
+<div class="foot">JEEP DASHBOARD • PROTOTYPE PRIVÉ • VERSION 0.1</div>
+</main>
+<script>
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===b.dataset.page));}));
+</script>
+</body></html>
